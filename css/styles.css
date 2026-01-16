@@ -1,0 +1,110 @@
+* {
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  font-family: sans-serif;
+  background-color: black;
+  /* removes default space */
+  margin: 0;
+  min-height: 100%;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+}
+
+.logo {
+  color: #c8979f;
+  margin-left: 5rem;
+  margin-top: 1rem;
+}
+
+.links {
+  display: flex;
+  list-style: none;
+  gap: 1rem;
+}
+
+a {
+  text-decoration: none;
+  color: #c8979f;
+}
+
+.boxes {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  /* adds 4rem to top and bottom then 2rem to left and right */
+  padding: 4rem 2rem;
+}
+
+/* styles both classes using , */
+.box-link,
+.box-button {
+  color: black;
+  font-weight: bold;
+  font-size: 16px;
+  background-color: yellow;
+  width: 300px;
+  height: 80px;
+  padding: 1rem;
+  display: block;
+  text-align: center;
+}
+
+.image-holder {
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.image-holder img {
+  width: 400px;
+  height: 250px;
+  object-fit: cover;
+}
+
+/* phone styling */
+@media (max-width: 767px) {
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem;
+  }
+
+  .logo {
+    margin-left: 0;
+  }
+
+  .links {
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+
+  .box-link,
+  .box-button {
+    width: 275px;
+  }
+
+  .image-holder img {
+    width: 275px;
+    height: 175px;
+  }
+}
+
+/* tablet styling */
+@media (max-width: 1023px) and (min-width: 768px) {
+  .logo {
+    margin-left: 2rem;
+  }
+
+  .links {
+    margin-right: 1rem;
+    gap: 0.7rem;
+  }
+}
